@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/rrichard/Documents/ReadySetBoole/ex05/build",
+  "command": "/usr/bin/c++   -std=gnu++20 -o CMakeFiles/computorv2.dir/ex05.cpp.o -c /home/rrichard/Documents/ReadySetBoole/ex05/ex05.cpp",
+  "file": "/home/rrichard/Documents/ReadySetBoole/ex05/ex05.cpp",
+  "output": "CMakeFiles/computorv2.dir/ex05.cpp.o"
+},
+{
+  "directory": "/home/rrichard/Documents/ReadySetBoole/ex05/build",
+  "command": "/usr/bin/c++   -std=gnu++20 -o CMakeFiles/computorv2.dir/ASTPrint.cpp.o -c /home/rrichard/Documents/ReadySetBoole/ex05/ASTPrint.cpp",
+  "file": "/home/rrichard/Documents/ReadySetBoole/ex05/ASTPrint.cpp",
+  "output": "CMakeFiles/computorv2.dir/ASTPrint.cpp.o"
+},
+{
+  "directory": "/home/rrichard/Documents/ReadySetBoole/ex05/build",
+  "command": "/usr/bin/c++   -std=gnu++20 -o CMakeFiles/computorv2.dir/ASTHelper.cpp.o -c /home/rrichard/Documents/ReadySetBoole/ex05/ASTHelper.cpp",
+  "file": "/home/rrichard/Documents/ReadySetBoole/ex05/ASTHelper.cpp",
+  "output": "CMakeFiles/computorv2.dir/ASTHelper.cpp.o"
+},
+{
+  "directory": "/home/rrichard/Documents/ReadySetBoole/ex05/build",
+  "command": "/usr/bin/c++   -std=gnu++20 -o CMakeFiles/computorv2.dir/AST.cpp.o -c /home/rrichard/Documents/ReadySetBoole/ex05/AST.cpp",
+  "file": "/home/rrichard/Documents/ReadySetBoole/ex05/AST.cpp",
+  "output": "CMakeFiles/computorv2.dir/AST.cpp.o"
+}
+]

@@ -1,0 +1,3 @@
+/home/rrichard/Documents/ReadySetBoole/ex05/build/CMakeFiles/computorv2.dir
+/home/rrichard/Documents/ReadySetBoole/ex05/build/CMakeFiles/edit_cache.dir
+/home/rrichard/Documents/ReadySetBoole/ex05/build/CMakeFiles/rebuild_cache.dir

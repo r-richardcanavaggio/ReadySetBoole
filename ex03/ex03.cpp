@@ -12,9 +12,7 @@
 
 #include <stack>
 #include <iostream>
-#include <sstream>
 #include <string>
-#include <cstdlib>
 
 bool	eval_formula( const std::string& str )
 {

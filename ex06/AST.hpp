@@ -13,10 +13,8 @@
 #pragma once
 
 #include <memory>
-#include <stdexcept>
-#include <iostream>
+
 #include "ASTNode.hpp"
-#include "RPN.hpp"
 
 // Abstract Syntax Tree Recursive functions
 std::unique_ptr<ASTNode>	parseFormula( std::string::iterator &it, std::string::iterator end );

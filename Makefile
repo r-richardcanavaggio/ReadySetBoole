@@ -3,7 +3,7 @@
 ################################################################################
 
 CXX			:= c++
-CXXFLAGS	:= -Werror -Wall -Wextra -std=c++14 -MMD -MP
+CXXFLAGS	:= -Werror -Wall -Wextra -std=c++20 -MMD -MP
 
 BIN_DIR		:= bin
 OBJ_DIR		:= .obj
@@ -25,7 +25,7 @@ EX_DIRS		:=	ex00 \
 #                                 SOURCE FILES                                 #
 ################################################################################
 
-FILES_ex05	:= AST.cpp ASTHelper.cpp ASTPrint.cpp ex05.cpp RPN.cpp
+FILES_ex05	:= AST.cpp ASTHelper.cpp ASTPrint.cpp ex05.cpp
 FILES_ex06	:= AST.cpp ASTHelper.cpp ASTPrint.cpp CNF.cpp ex06.cpp RPN.cpp
 FILES_ex09	:= ex09.cpp set_operations.cpp
 

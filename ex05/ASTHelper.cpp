@@ -11,6 +11,7 @@
 /* ************************************************************************** */
 
 #include <regex>
+
 #include "AST.hpp"
 
 std::unique_ptr<ASTNode>	eliminateImplications( std::unique_ptr<ASTNode> node )

@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/computorv2.dir/link.d CMakeFiles/computorv2.dir/ex05.cpp.o CMakeFiles/computorv2.dir/ASTPrint.cpp.o CMakeFiles/computorv2.dir/ASTHelper.cpp.o CMakeFiles/computorv2.dir/AST.cpp.o -o computorv2

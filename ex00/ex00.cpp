@@ -12,13 +12,14 @@
 
 #include <iostream>
 #include <string>
+#include <cstdint>
 
 uint32_t	adder( uint32_t a, uint32_t b )
 {
 	uint32_t	x = a;
 	uint32_t	y = b;
 	uint32_t	carry;
-	
+
 	while (y != 0)
 	{
 		carry = (x & y) << 1;

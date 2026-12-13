@@ -10,6 +10,9 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <iostream>
+#include <stack>
+
 #include "AST.hpp"
 
 void	print2D( const ASTNode* node, const std::string& prefix, bool isLeft, bool isRoot )
@@ -27,6 +30,43 @@ void	print2D( const ASTNode* node, const std::string& prefix, bool isLeft, bool 
 
 	if (node->left)
 		print2D(node->left.get(), prefix + (isRoot ? "" : (isLeft ? "    " : "│   ")), true, false);
+}
+
+std::string toInfix( const std::string& formula )
+{
+	std::stack<std::string>	_stack;
+
+	for (const auto& c : formula)
+	{
+		if (c == '0' || c == '1' || (isalpha(c)))
+			_stack.push(std::string(1, c));
+		else if (c == '!')
+		{
+			if (_stack.empty())
+				throw std::runtime_error("Error: missing operand for '!");
+			std::string	operand = _stack.top();
+			_stack.pop();
+			std::string subExpr = "(!" + operand + ")";
+			_stack.push(subExpr); 
+		}
+		else if (c == '&' || c == '|' || c == '^' || c == '>' || c == '=')
+		{
+			if (_stack.size() < 2)
+				throw std::runtime_error("Error: missing operand for binary operator");
+			std::string	operand2 = _stack.top();
+			_stack.pop();
+			std::string	operand1 = _stack.top();
+			_stack.pop();
+			std::string	opStr(1, c);
+			std::string	subExpr = "(" + operand1 + " " + opStr + " " + operand2 + ")";
+			_stack.push(subExpr);
+		}
+		else
+			throw std::runtime_error("Error: operator not supported");
+	}
+	if (_stack.size() != 1)
+		throw std::runtime_error("Error: wrong expression");
+	return(_stack.top());
 }
 
 void	printASTFormula( const std::string& formula )
