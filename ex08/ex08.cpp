@@ -20,7 +20,7 @@ std::vector<std::vector<int32_t>>	powerset( std::vector<int32_t> set )
 	std::vector<std::vector<int32_t>>	res;
 	size_t								n = set.size();
 
-	for (size_t mask = 0; mask < (1 << n); mask++)
+	for (int32_t mask = 0; mask < (1 << n); mask++)
 	{
 		std::vector<int32_t>	newSet;
 		for (size_t j = 0; j < n; j++)
